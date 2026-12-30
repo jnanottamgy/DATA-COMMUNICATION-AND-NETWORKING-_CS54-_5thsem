@@ -168,3 +168,5 @@ tbody tr:first-child{break-after:avoid}tbody tr:last-child{break-before:avoid}
 
 .fq li:only-child,.fq tbody tr:only-child{break-before:auto;break-after:auto}
 .hl td{padding:1.9px 8px 1.9px 0!important;font-size:9.1pt}.hl .bar{width:74px}.hl td:nth-child(4){width:80px}.hl td.bx{font-size:10pt}
+
+.gy{color:#8A94A6}

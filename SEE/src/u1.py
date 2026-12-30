@@ -168,7 +168,7 @@ def d_msg(kind):
             g=t in("sp","cr lf"); d.rect(x+.7,y,w_-1.4,rh,SOFT if g else C.T,C.A,3,1.3); d.text(x+w_/2,y+rh/2,t,11 if g else 13,400 if g else 600,GREY if g else INK); x+=w_
         d.text(Wd+14,y+rh/2-8,lab,13,700,C.A,"start"); d.text(Wd+14,y+rh/2+9,sub_,11.5,400,GREY,"start")
     row(first,"Request line" if kind=="request" else "Status line","always the first line",y)
-    row([("Header name:",150),("sp",30),("Value",240),("cr lf",50)],"Header lines","one or more",y+46)
+    row([("Header name:",150),("sp",30),("Value",240),("cr lf",50)],"Header lines","zero or more",y+46)
     d.text(Wd/2,y+46+rh+9,"⋮",16,700,GREY)
     row([("cr lf",60)],"Blank line","headers end here",y+112)
     d.rect(X+.7,y+158,Wd-1.4,70,WHITE,C.A,3,1.3,"6 5"); d.text(Wd/2,y+193,"Entity body",13,600)
@@ -220,7 +220,7 @@ def d_ftpseq():
 def d_mail():
     d=D(W,190,"email")
     d.box(2,58,100,54,"A’s user\nagent",C.T,C.A,13); d.server(216,84,"A’s mail server",58,72); d.server(430,84,"B’s mail server",58,72); d.box(540,58,100,54,"B’s user\nagent",C.T,C.A,13)
-    d.arrow(106,84,184,84,sw=2.2); d.arrow(248,84,398,84,sw=3); d.arrow(536,84,462,84,GOOD,2.2,"6 4")
+    d.arrow(106,84,184,84,sw=2.2); d.arrow(248,84,398,84,sw=3); d.arrow(462,84,536,84,GOOD,2.2,"6 4")
     d.text(145,70,"SMTP",12,700,C.A); d.text(323,68,"SMTP, port 25",13,700,C.A); d.text(323,102,"direct, over TCP",11.5,400,GREY); d.text(499,66,"POP3",11.5,700,GOOD); d.text(499,102,"or IMAP",11.5,700,GOOD)
     d.text(216,36,"message queue",11.5,500,GREY); d.text(430,36,"B’s mailbox",11.5,500,GREY)
     for x,y,n in((52,42,1),(145,48,2),(300,44,3),(346,44,4),(430,16,5),(590,42,6)): d.circle(x,y,10.5,C.A); d.text(x,y,str(n),12,700,WHITE)
@@ -338,7 +338,7 @@ def html():
     h+=topic("1.5","The four addresses, one per layer","4–8")
     h+=idea(p("The same parcel needs a <b>person’s name</b>, a <b>flat number</b>, a <b>street address</b> and the <b>next courier’s stop</b>. Data is the same. Each layer asks a different question, so each has its own kind of address."))
     h+=q("Addresses used at each layer",11,"4–8","What are the types of addresses (identifiers) used in each of the following layers? i. Application layer ii. Network layer iii. Transport layer iv. Data-link layer.")
-    h+=ans(tbl(["Layer","Address","Size","Example","What it finds"],[["Application","Name (specific address)","varies","www.msrit.edu, a@msrit.edu","A service, in a form people can remember"],["Transport","Port number","16 bits","80, 25, 53","The right <b>program</b> on the host"],["Network","Logical (IP) address","32 bits (IPv4)","192.168.10.55","The right <b>host</b> anywhere on the Internet"],["Data link","Physical (MAC) address","48 bits","4A:30:10:21:10:1A","The <b>next device</b> on this link"]],"",[15,20,14,25,26])+p("The physical layer has no address, because it only sends bits.")+d_addr())
+    h+=ans(tbl(["Layer","Address","Size","Example","What it finds"],[["Application","Name (specific address)","varies","www.msrit.edu, a@msrit.edu","A service, in a form people can remember"],["Transport","Port number","16 bits","80, 25, 53","The right <b>program</b> on the host"],["Network","Logical (IP) address","32 bits (IPv4)","167.199.170.82","The right <b>host</b> anywhere on the Internet"],["Data link","Physical (MAC) address","48 bits","4A:30:10:21:10:1A","The <b>next device</b> on this link"]],"",[15,20,14,25,26])+p("The physical layer has no address, because it only sends bits.")+d_addr())
     h+=sub("If it asks “logical vs physical address”")
     h+=tbl(["Point","Logical (IP)","Physical (MAC)"],[["Given by","Software, by the network administrator","Hardware, stored in the network card"],["Size","32 bits","48 bits"],["Scope","Global, across all networks","Local, inside one link"],["On the way","Stays the same end to end","Changes at every hop"],["If you move to another network","It changes","It stays the same"]],"",[30,35,35])+end()
     # ---------------- 1.6
@@ -362,7 +362,7 @@ def html():
     h+=idea(p("The browser sends a <b>request</b>. The server sends a <b>response</b>. Both are plain readable text with the same shape: <b>one first line, some header lines, a blank line, then an optional body</b>. Learn that shape once and you know both."))
     h+=q("Request and response message format",7,"6–10","Demonstrate the format of HTTP request and response messages with appropriate examples. Explain the significance of each component in the message structure.")
     h+=ans(sub("Request message")+d_msg("request")+code("<b>GET /somedir/page.html HTTP/1.1</b>   <i>method, URL, version</i>\nHost: www.someschool.edu          <i>where the page is stored</i>\nConnection: close                 <i>do not keep the connection open</i>\nUser-agent: Mozilla/5.0           <i>type of browser</i>\nAccept-language: fr               <i>language the user prefers</i>\n                                  <i>blank line ends the headers</i>")
-      +sub("Response message")+d_msg("response")+code("<b>HTTP/1.1 200 OK</b>                          <i>version, status code, phrase</i>\nConnection: close\nDate: Tue, 18 Aug 2015 15:44:04 GMT      <i>when the response was made</i>\nServer: Apache/2.2.3 (CentOS)            <i>type of web server</i>\nLast-Modified: Tue, 18 Aug 2015 15:11:03 <i>used for caching</i>\nContent-Length: 6821                     <i>size in bytes</i>\nContent-Type: text/html                  <i>kind of object</i>\n\n(data data data ...)                     <i>the page itself</i>"))
+      +sub("Response message")+d_msg("response")+code("<b>HTTP/1.1 200 OK</b>                              <i>version, status code, phrase</i>\nConnection: close\nDate: Tue, 18 Aug 2015 15:44:04 GMT          <i>when the response was sent</i>\nServer: Apache/2.2.3 (CentOS)                <i>type of web server</i>\nLast-Modified: Tue, 18 Aug 2015 15:11:03 GMT <i>used for caching</i>\nContent-Length: 6821                         <i>size in bytes</i>\nContent-Type: text/html                      <i>kind of object</i>\n\n(data data data ...)                         <i>the page itself</i>"))
     h+=cols(sub("Methods")+tbl(None,[["GET","Ask for an object"],["POST","Send form data in the body"],["HEAD","Like GET, but only headers come back"],["PUT","Upload an object"],["DELETE","Delete an object"]],"tight",[28,72]),sub("Status codes")+tbl(None,[["200","OK: here is the object"],["301","Moved Permanently"],["304","Not Modified: use your copy"],["400","Bad Request: not understood"],["404","Not Found"],["505","HTTP Version Not Supported"]],"tight",[20,80]))
     h+=mem(p("Status codes by first digit: <b>2</b> = success, <b>3</b> = go elsewhere, <b>4</b> = the client made a mistake, <b>5</b> = the server has a problem."))+end()
     # ---------------- 1.8

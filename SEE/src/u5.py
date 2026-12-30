@@ -106,8 +106,8 @@ def d_hsol():
     d.arrow(112,46,319,56,C.A,2); d.text(215,40,"RTS",12.5,700,C.A); d.arrow(319,78,112,88,GOOD,2); d.text(215,72,"CTS",12.5,700,GOOD); d.arrow(323,78,530,88,GOOD,2); d.text(427,72,"CTS, C hears this one",12.5,700,GOOD)
     d.arrow(112,112,319,124,C.A,2); d.text(215,106,"Data",12.5,700,C.A); d.arrow(319,160,112,170,GOOD,2); d.text(215,154,"ACK",12.5,700,GOOD); d.rect(474,96,116,82,SOFT,GREY,6,1.4,"5 4"); d.lines(532,137,"C sets NAV\nand waits",13,700); d.text(532,196,"now C may try",12,600,GOOD,halo=True); return d.out("RTS and CTS solve the hidden station problem")
 def d_exposed():
-    d=D(W,190,"exposed station"); ell(d,238,94,158,72,C.T,C.A); ell(d,404,94,158,72,WARNT,WARN); st_(d,106,96,"B"); st_(d,238,96,"A",True); st_(d,372,96,"C",True); st_(d,530,96,"D")
-    d.arrow(219,96,125,96,C.A,2.6); d.text(172,80,"sending",12,600,C.A); d.line(391,96,506,96,GREY,2.2,"6 5"); d.cross(450,96,7); d.text(450,72,"could send, but waits",12,700,BAD); d.text(120,12,"range of A",12.5,700,C.A); d.text(526,12,"range of C",12.5,700,WARN); d.text(321,180,"C hears A, so it stays silent. But C to D would not disturb A to B at all.",12.5,500,GREY); return d.out("The exposed station problem")
+    d=D(W,190,"exposed station"); ell(d,238,94,158,72,C.T,C.A); ell(d,377,94,174,72,WARNT,WARN); st_(d,106,96,"B"); st_(d,238,96,"A",True); st_(d,372,96,"C",True); st_(d,530,96,"D")
+    d.arrow(219,96,125,96,C.A,2.6); d.text(172,80,"sending",12,600,C.A); d.line(391,96,506,96,GREY,2.2,"6 5"); d.cross(450,96,7); d.text(462,72,"could send, but waits",12,700,BAD); d.text(120,12,"range of A",12.5,700,C.A); d.text(526,12,"range of C",12.5,700,WARN); d.text(321,180,"C hears A, so it stays silent. But C to D would not disturb A to B at all.",12.5,500,GREY); return d.out("The exposed station problem")
 def d_sig():
     d=D(W,136,"signals"); 
     for k,t in enumerate(("Analog","Digital, 2 levels","Digital, 4 levels")):
@@ -179,7 +179,7 @@ def d_sampl():
             for l in lv: d.line(x0+6,yc-l*am,x0+200,yc-l*am,"#DDE3EB",1)
         if k<2: wave(d,fn,x0+14,x0+194,yc,am,C.M,1.8,dash="4 3" if k else None)
         for t in T:
-            x=x0+14+180*t; v=fn(t); q=min(lv,key=lambda l:abs(l-v))
+            x=(x0+14+180*t) if k<2 else (x0+23+171*t); v=fn(t); q=min(lv,key=lambda l:abs(l-v))
             if k==0: d.line(x,yc,x,yc-v*am,C.A,3); d.circle(x,yc-v*am,3.6,C.A)
             if k==1: d.line(x,yc,x,yc-q*am,C.A,3); d.circle(x,yc-q*am,3.6,WARN)
             if k==2: d.circle(x,yc-q*am,4,WARN); d.text(x,yc-q*am-11 if q>-.8 else yc-q*am-11,f"{lv.index(q):03b}",10.5,700,INK,mono=True)
@@ -399,7 +399,7 @@ def html():
     h+=sub("How to draw without mistakes")+ol("Write the bits on top and draw a <b>dotted line</b> between every two bits.","Unipolar, NRZ-L, RZ: look only at the bit itself.","NRZ-I: start at the given level (usually plus). At every <b>1</b>, flip.","Manchester: mark the <b>middle</b> of each bit. 1 goes up there, 0 goes down there. Then join the pieces.","Differential Manchester: <b>always</b> flip in the middle. Flip at the start <b>only if the bit is 0</b>.")
     h+=trap(p("Some books and teachers use the opposite rule for Manchester and NRZ-L. Write your rule beside the figure and you are safe."))
     h+=keep(num("110011010 in five schemes",2,"8–10","Construct the unipolar NRZ, return to zero, bipolar, Manchester and differential Manchester signal pattern for the binary sequence 110011010."),waves("110011010",["Unipolar NRZ","Polar RZ","AMI","Manchester","Diff. Manchester"],"Level before the first bit is plus. The first 1 of AMI is drawn plus.",starts={"AMI":-1}))
-    h+=keep(num("Other bit streams",9,"6–8","Draw the graph of unipolar NRZ, NRZ-I, Polar RZ, Manchester and Differential Manchester for the data stream 1001101010 assuming that the last signal level has been positive."),waves("1001101010",["Unipolar NRZ","NRZ-I","Polar RZ","Manchester","Diff. Manchester"],"1001101010 (Aug 2024, Cyber). Last level = plus."))
+    h+=keep(num("Other bit streams",9,"6–8","Draw the graph of unipolar NRZ, NRZ-I, Polar RZ, Manchester and Differential Manchester for the data stream 1001101010 assuming that the last signal level has been positive."),waves("1001101010",["Unipolar NRZ","NRZ-I","Polar RZ","Manchester","Diff. Manchester"],"1001101010 (Aug 2024, Cyber). Level before the first bit = plus."))
     h+=p("These are all the other streams that were asked. Draw each one yourself first, then check. In all of them the level before the first bit is <b>plus</b>, so the first AMI or pseudoternary pulse is <b>minus</b>.")
     def wv(b,s,c): return keep(waves(b,s,c,rowh=50))
     h+=wv("1100110101",["Unipolar NRZ","NRZ-I","Polar RZ","Manchester","Diff. Manchester"],"1100110101 (Jan 2026, AI&ML)")
@@ -413,7 +413,7 @@ def html():
     h+=wv("01010101",["Manchester","Diff. Manchester"],"01010101 (Aug 2022)")
     h+=q("The techniques of digital-to-digital conversion",6,"6–8","Discuss the three techniques of digital to digital conversion in brief. / Give the comparison among Unipolar, Polar and Bipolar Line Coding techniques.")
     h+=ans(p("Digital-to-digital conversion turns digital data into a digital signal. Three techniques are used: <b>line coding</b> (always needed), <b>block coding</b> and <b>scrambling</b> (may or may not be needed).")
-      +p("<b>1. Line coding</b>","li")+tbl(["Family","Levels","Schemes","Good and bad"],[["Unipolar","0 and +","NRZ","Simple. But costly in power, has a DC component, poor synchronisation"],["Polar","+ and −","NRZ-L, NRZ-I, RZ, Manchester, differential Manchester","Less power. Manchester has no DC component and good synchronisation, but needs double bandwidth"],["Bipolar","+, 0 and −","AMI, pseudoternary","No DC component. Long runs of 0s lose synchronisation"]],"",[13,14,29,44])
+      +p("<b>1. Line coding</b>","li")+tbl(["Family","Levels","Schemes","Good and bad"],[["Unipolar","0 and +","NRZ","Simple. But costly in power, has a DC component, poor synchronisation"],["Polar","+ and − (RZ also 0)","NRZ-L, NRZ-I, RZ, Manchester, differential Manchester","Less power. Manchester has no DC component and good synchronisation, but needs double bandwidth"],["Bipolar","+, 0 and −","AMI, pseudoternary","No DC component. In AMI, long runs of 0s lose synchronisation"]],"",[13,14,29,44])
       +p("<b>2. Block coding (mB/nB).</b> Every group of <b>m</b> bits is replaced by a longer group of <b>n</b> bits, for example 4B/5B. It gives synchronisation and some error detection. After that, line coding is applied.")
       +p("<b>3. Scrambling.</b> Long runs of zeros in AMI are replaced by a special pattern (B8ZS, HDB3). It keeps synchronisation without increasing the number of bits."))
     h+=sub("Small definitions that were asked with it")

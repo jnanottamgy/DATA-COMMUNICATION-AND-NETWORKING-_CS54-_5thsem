@@ -21,7 +21,7 @@ def d_mux():
     d.box(14,138,192,34,"Multiplexing",C.A,None,13.5,700,WHITE); d.box(436,138,192,34,"Demultiplexing",GOOD,None,13.5,700,WHITE)
     d.box(14,186,192,30,"Network layer",WHITE,GREY,12.5); d.box(436,186,192,30,"Network layer",WHITE,GREY,12.5)
     d.line(110,172,110,186,GREY,1.6); d.line(532,172,532,186,GREY,1.6); d.arrow(208,201,434,201,sw=3)
-    d.text(321,186,"one shared connection",12,600); d.text(321,217,"segments of all apps, mixed",11.5,400,GREY)
+    d.text(321,186,"one shared path (IP)",12,600); d.text(321,217,"segments of all apps, mixed",11.5,400,GREY)
     d.text(321,60,"socket = door of a program,",12,500,GREY); d.text(321,77,"named by its port number",12,500,GREY)
     return d.out("Multiplexing gathers from many programs. Demultiplexing hands out to the right one.")
 def d_mux80():
@@ -233,7 +233,11 @@ def rtt(samples,e,v):
     for s in samples:
         e2=.875*e+.125*s; v2=.75*v+.25*abs(s-e2); o.append((s,e,v,e2,v2,e2+4*v2)); e,v=e2,v2
     return o
-def n2(x): return f"{x:.2f}"
+def n2(x): return f"{x+1e-9:.2f}"      # round halves up
+def rtt_old(samples,e,v):               # the other convention: DevRTT uses the EstimatedRTT from before the sample
+    o=[]
+    for s in samples: v=.75*v+.25*abs(s-e); e=.875*e+.125*s; o.append((s,e,v,e+4*v))
+    return o
 def rtt_tbl(samples,e,v): return tbl(["SampleRTT","EstimatedRTT","DevRTT","Timeout"],[[f"{s} ms",n2(a)+" ms",n2(b)+" ms",f"<b>{n2(c)} ms</b>"] for s,_,_,a,b,c in rtt(samples,e,v)],"tight",[25,25,25,25])
 
 # ============================================================ content
@@ -262,7 +266,7 @@ def html():
     h+=p("<b>At the receiver</b>, add the sum of the three words and the checksum:")
     h+=work("  0100101011000010","+ 1011010100111101","  ----------------","  <b>1111111111111111</b>   <i>all 1s, so no error is detected</i>")
     h+=q("Can the receiver be sure there is no error?",1,"4","The UDP receiver finds that the computed checksum matches the value carried in the checksum field. Can the receiver be absolutely certain that no bit errors have occurred? Explain.")
-    h+=ans(p("<b>No.</b> The checksum only checks the <b>sum</b>. If two errors cancel each other, the sum stays the same and nobody notices.")+tbl(["","Word 1","Word 2","Sum"],[["Sent","0101 (5)","0011 (3)","8"],["Received","010<b>0</b> (4)","0<b>100</b> (4)","8, same as before"]],"tight",[22,26,26,26])+p("Bits changed in both words, but the checksum still matches. So the checksum is a weak test. Stronger checks such as CRC are used in the data-link layer."))
+    h+=ans(p("<b>No.</b> The checksum only checks the <b>sum</b>. If two errors cancel each other, the sum stays the same and nobody notices.")+tbl(["","Word 1","Word 2","Sum"],[["Sent","0101 (5)","0010 (2)","7"],["Received","010<b>0</b> (4)","001<b>1</b> (3)","7, same as before"]],"tight",[22,26,26,26])+p("One bit changed in each word, but the checksum still matches. So the checksum is a weak test. Stronger checks such as CRC are used in the data-link layer."))
     h+=q("Why choose UDP instead of TCP?",3,"4","Why an application developer would ever choose to build an application over UDP rather than over TCP? Justify.")
     h+=ans(ol("<b>Finer control over what is sent and when.</b> UDP sends data at once. TCP may hold it back because of congestion control. In a live call, a late word is worse than a lost word.","<b>No connection setup.</b> There is no 3-way handshake, so no extra RTT. This is why DNS uses UDP.","<b>No connection state.</b> The server stores no buffers or sequence numbers, so it can support many more clients.","<b>Small header.</b> 8 bytes, against 20 bytes in TCP."))
     h+=tbl(["Point","TCP: connection-oriented","UDP: connectionless"],[["Setup","3-way handshake","None"],["Reliability","ACKs, retransmission, in-order delivery","None"],["Flow and congestion control","Yes","No"],["Header","20 to 60 bytes","8 bytes"],["Speed","Slower","Faster"],["Used by","HTTP, SMTP, FTP","DNS, streaming, voice"]],"",[30,38,32])+end()
@@ -317,7 +321,7 @@ def html():
     h+=sub("All other versions asked so far. Cover the answers and try them.")
     def row(lbl,s,e,v): return [[lbl if i==0 else "",f"{e}, {v}" if i==0 else "",f"{x[0]}",n2(x[3]),n2(x[4]),f"<b>{n2(x[5])}</b>"] for i,x in enumerate(rtt(s,e,v))]
     h+=tbl(["Paper","Start Est, Dev","Sample","Est","Dev","Timeout"],row("CIE-1 Oct 2026",[140,90],100,5)+row("CIE-1 Apr 2025",[170],150,20)+row("SEE Aug 2024 (old), Sep 2022",[106,115],100,5),"tight",[30,17,12,14,13,14])
-    h+=trap(p("Find the <b>new</b> EstimatedRTT first, then use it inside DevRTT. Your CIE scheme does it in this order. The multiplier at the end is <b>4</b>. Write the substitution line, not only the answer."))+end()
+    h+=trap(p("Here the <b>new</b> EstimatedRTT goes into DevRTT. Some solutions use the <b>old</b> one: then 106 gives Dev 5.25 and timeout 121.75. Write which one you use. The multiplier at the end is <b>4</b>."))+end()
     # ---------------- 2.7
     h+=topic("2.7","TCP sequence and ACK numbers","5–10")
     h+=idea(p("TCP does not number segments 1, 2, 3. It numbers every <b>byte</b>. A segment’s sequence number is the number of its <b>first byte</b>. The ACK number is the <b>next byte the receiver wants</b>.")+p("So if a segment starts at 127 and carries 80 bytes, it holds bytes 127 to 206, and the receiver answers “now send me 207”."))

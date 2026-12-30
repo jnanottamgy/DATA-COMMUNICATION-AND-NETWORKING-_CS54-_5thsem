@@ -204,7 +204,7 @@ def d_token():
         if k==2:
             d.line(cx-70,cy,cx+70,cy,INK,4)
             for i,n in enumerate(N): x=cx-54+i*36; d.line(x,cy,x,cy-30,C.A,1.8); nd(x,cy-44,n,13)
-            d.path(f"M{cx-54} {cy+10}C{cx-54} {cy+60},{cx+54} {cy+60},{cx+54} {cy+12}",C.A,1.8,"none","5 4"); d.head(cx+54,cy+10,-math.pi/2,C.A,7); d.text(cx,cy+64,"logical ring",11,500,GREY)
+            d.path(f"M{cx+54} {cy+6}C{cx+54} {cy+60},{cx-54} {cy+60},{cx-54} {cy+14}",C.A,1.8,"none","5 4"); d.head(cx-54,cy+10,-math.pi/2,C.A,7); d.text(cx,cy+64,"logical ring",11,500,GREY)
         if k==3:
             for q_ in P(cx,cy,r): d.line(cx,cy,*q_,C.A,1.8)
             d.box(cx-20,cy-13,40,26,"Hub",C.A,None,12,700,WHITE); [nd(*q_,n) for q_,n in zip(P(cx,cy,r),N)]

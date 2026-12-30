@@ -128,9 +128,9 @@ def d_ip():
 def d_frag():
     d=D(W,212,"fragmentation")
     d.box(2,8,40,36,"H",C.A,None,13,700,WHITE,r=4); d.rect(43,8,597,36,C.T,C.A,4,1.4); d.text(340,26,"4384 bytes of data (packet of 4404 bytes)",13.5,700)
-    d.text(321,62,"too big for a link with MTU 1500, so the router cuts it",12,500,GREY)
     X=[(43,200,"bytes 0 to 1479"),(245,200,"bytes 1480 to 2959"),(447,193,"2960 to 4383")]
     for x,w_,t in X: d.line(x,44,x,92,"#CBD2DC",1.2,"3 4")
+    d.text(321,68,"too big for a link with MTU 1500, so the router cuts it",12,500,GREY,halo=True)
     P=[(2,212,"0 to 1479","1","0"),(218,212,"1480 to 2959","1","185"),(434,206,"2960 to 4383","0","370")]
     for x,w_,t,m,o in P:
         d.box(x,92,30,36,"H",C.A,None,12.5,700,WHITE,r=4); d.rect(x+31,92,w_-31,36,C.T,C.A,4,1.4); d.text(x+31+(w_-31)/2,110,t,13,600)
@@ -389,7 +389,7 @@ def html():
     h+=idea(p("In distance vector you only know what your neighbours tell you. In link state, <b>every router gets the full map</b> and finds the shortest routes by itself, like Google Maps.")+p("The method for finding the shortest routes is <b>Dijkstra’s algorithm</b>, and it is one simple rule: <b>always pick the nearest node you have not picked yet</b>, then see whether it gives a shorter way to its neighbours."))
     h+=q("The link-state routing algorithm",6,"6–8","Explain the Link state routing algorithm with an example.")
     h+=ans(d_flood()+ol("Each node finds its neighbours and the cost of each link.","It writes this in a <b>link-state packet (LSP)</b> and sends it to all nodes. This is <b>flooding</b>.","From all the LSPs, every node builds the same <b>link-state database (LSDB)</b>, which is the full map.","Each node runs <b>Dijkstra’s algorithm</b> on the LSDB to get its own least-cost tree and forwarding table.")
-      +code("<b>Dijkstra(root)</b>\n  Tree = { root },  D[root] = 0\n  for each node y:\n      if y is a neighbour of root: D[y] = cost of that link\n      else:                        D[y] = infinity\n\n  repeat until all nodes are in Tree:\n      w = the node outside Tree with the smallest D[w]\n      add w to Tree\n      for each neighbour x of w that is outside Tree:\n          D[x] = min( D[x], D[w] + cost(w, x) )")+p("As the example, solve the graph on the next page."))
+      +code("<b>Dijkstra(root)</b>\n  Tree = { root },  D[root] = 0\n  for each other node y:\n      if y is a neighbour of root: D[y] = cost of that link\n      else:                        D[y] = infinity\n\n  repeat until all nodes are in Tree:\n      w = the node outside Tree with the smallest D[w]\n      add w to Tree\n      for each neighbour x of w that is outside Tree:\n          D[x] = min( D[x], D[w] + cost(w, x) )")+p("As the example, solve the graph on the next page."))
     h+=tbl(["Point","Distance vector","Link state"],[["What it sends","Its distances to all nodes","Only the costs to its neighbours"],["To whom","Neighbours only","Every node (flooding)"],["Algorithm","Bellman-Ford","Dijkstra"],["Speed","Slow, count to infinity","Fast"],["Protocol","RIP","OSPF"]],"tight",[24,38,38])
     h+=num("Least-cost paths from A",3,"5–8","Using the given network graph, apply the Link State Routing algorithm to determine the least cost path from source node A to all other nodes. Show your calculations and the resulting routing table.")
     h+=d_grow()+p("Now the same thing as a table. This is what you write in the exam. “7, B” means cost 7, coming from B. The boxed value is the smallest one left, so that node is picked next. Grey values are final.")
