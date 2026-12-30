@@ -10,6 +10,8 @@ Start with page 2, then go unit by unit.
 
 **`DCN_Study_These_First.pdf`** is the short version: 41 topics and 109 questions in 149 pages, with the same answers. It opens with a tick list of every question, its marks and how often it was asked. Topic numbers match the full book.
 
+**`DCN_Final_35.pdf`** is for the last days: the 7 most asked questions of each unit in 80 pages. Page 2 explains the past-paper numbers, page 3 ranks all 35 questions, and the last page has every formula.
+
 ## Rebuilding
 Sources are in `src/`. You need Python 3 (`fonttools`, `pillow`, `pypdf`), Node with Playwright, and the Inter font.
 
@@ -18,4 +20,5 @@ cd src
 python3 fonts.py           # once
 python3 build.py           # writes out/DCN_SEE_Study_Book.pdf
 python3 build.py first     # writes out/DCN_Study_These_First.pdf
+python3 build.py final     # writes out/DCN_Final_35.pdf
 ```

@@ -1,0 +1,958 @@
+{
+"papers": [
+"SEE Aug 2025 (CSE)",
+"SEE Sep 2023 (Cyber)",
+"SEE Aug 2025 (AI&DS)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Jan 2026 (Cyber)",
+"SEE Jan 2026 (CSE-AI&ML CN)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (Cyber)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Sep 2023 (AI&ML)",
+"Supp Jul 2023 (CSE)",
+"Supp Sep 2022 (CSE)",
+"SEE Aug 2022 (CSE)",
+"SEE Aug 2022 (CSE DC)",
+"SEE Sep 2023 (CSE)",
+"Supp Sep 2025 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Jun 2026 (AI&DS)"
+],
+"all": [
+"SEE Aug 2022 (CSE DC)",
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (Cyber)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2024 (Cyber)",
+"CIE-1 Apr 2025 (CSE)",
+"CIE-2 Jun 2025 (CSE)",
+"SEE Aug 2025 (AI&DS)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (Cyber)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (CSE-AI&ML CN)",
+"SEE Jan 2026 (Cyber)",
+"SEE Jun 2026 (AI&DS)",
+"CIE-1 Oct 2026 (CSE)"
+],
+"q": {
+"1 Layers: TCP/IP + OSI": {
+"see": [
+"SEE Aug 2022 (CSE DC)",
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Sep 2023 (Cyber)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (AI&DS)",
+"SEE Aug 2025 (Cyber)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (Cyber)",
+"SEE Jan 2026 (CSE-AI&ML CN)"
+],
+"cse": [
+"SEE Aug 2022 (CSE DC)",
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "CIE-1 Oct 2026 (CSE)",
+"lo": 4,
+"hi": 10
+},
+"1 Topologies": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"SEE Aug 2022 (CSE DC)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Sep 2023 (Cyber)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (Cyber)",
+"SEE Jan 2026 (CSE-AI&ML CN)",
+"SEE Jan 2026 (Cyber)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"SEE Aug 2022 (CSE DC)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2025 (CSE old)"
+],
+"last": "SEE Jan 2026 (Cyber)",
+"lo": 6,
+"hi": 8
+},
+"1 Addresses per layer": {
+"see": [
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (Cyber)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (Cyber)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (CSE-AI&ML CN)",
+"SEE Jan 2026 (Cyber)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"Supp Jul 2023 (CSE)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 4,
+"hi": 8
+},
+"1 DNS resolution": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"SEE Jan 2026 (CSE-AI&ML CN)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)"
+],
+"last": "SEE Jan 2026 (CSE-AI&ML CN)",
+"lo": 4,
+"hi": 10
+},
+"1 E-mail SMTP": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)"
+],
+"last": "CIE-1 Oct 2026 (CSE)",
+"lo": 5,
+"hi": 10
+},
+"1 HTTP persistent": {
+"see": [
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2025 (AI&DS)",
+"Supp Sep 2025 (CSE)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "CIE-1 Oct 2026 (CSE)",
+"lo": 5,
+"hi": 10
+},
+"1 HTTP messages": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (AI&DS)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 6,
+"hi": 10
+},
+"2 Congestion control": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "CIE-1 Oct 2026 (CSE)",
+"lo": 4,
+"hi": 10
+},
+"2 GBN + SR": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"SEE Aug 2022 (CSE DC)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (Cyber)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"SEE Aug 2022 (CSE DC)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "CIE-1 Oct 2026 (CSE)",
+"lo": 5,
+"hi": 10
+},
+"2 RTT timeout": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"Supp Sep 2025 (CSE)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "CIE-1 Oct 2026 (CSE)",
+"lo": 5,
+"hi": 8
+},
+"2 TCP connection": {
+"see": [
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (AI&DS)",
+"Supp Sep 2025 (CSE)"
+],
+"cse": [
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "Supp Sep 2025 (CSE)",
+"lo": 5,
+"hi": 10
+},
+"2 Mux/demux": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (AI&DS)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 6,
+"hi": 10
+},
+"2 UDP": {
+"see": [
+"SEE Aug 2022 (CSE DC)",
+"Supp Sep 2022 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE DC)",
+"Supp Sep 2022 (CSE)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)"
+],
+"last": "SEE Aug 2025 (AI&DS)",
+"lo": 4,
+"hi": 10
+},
+"2 TCP segment": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (AI&DS)",
+"SEE Jan 2026 (CSE-AI&ML CN)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2025 (CSE old)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 5,
+"hi": 10
+},
+"3 Address sums": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Sep 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (AI&DS)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (CSE-AI&ML CN)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "CIE-1 Oct 2026 (CSE)",
+"lo": 5,
+"hi": 10
+},
+"3 RIP + count to infinity": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (AI&DS)",
+"Supp Sep 2025 (CSE)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 6,
+"hi": 10
+},
+"3 Dijkstra": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (AI&DS)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 5,
+"hi": 10
+},
+"3 Classful + CIDR theory": {
+"see": [
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"SEE Jan 2026 (CSE-AI&ML CN)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE old)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 4,
+"hi": 8
+},
+"3 Fragmentation": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (CSE-AI&ML CN)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Feb 2024 (CSE CN)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "SEE Jan 2026 (CSE-AI&ML CN)",
+"lo": 5,
+"hi": 8
+},
+"3 IPv4 datagram": {
+"see": [
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (AI&DS)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (CSE-AI&ML CN)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2025 (CSE)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 6,
+"hi": 10
+},
+"3 OSPF": {
+"see": [
+"Supp Sep 2022 (CSE)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)"
+],
+"cse": [
+"Supp Sep 2022 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "Supp Sep 2025 (CSE)",
+"lo": 5,
+"hi": 8
+},
+"4 CRC": {
+"see": [
+"SEE Aug 2022 (CSE DC)",
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Sep 2023 (Cyber)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (AI&DS)",
+"SEE Aug 2025 (Cyber)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (Cyber)",
+"SEE Jan 2026 (CSE-AI&ML CN)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE DC)",
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 5,
+"hi": 10
+},
+"4 Framing/stuffing": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"SEE Aug 2022 (CSE DC)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Sep 2023 (Cyber)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (Cyber)",
+"SEE Aug 2025 (AI&DS)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (Cyber)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"SEE Aug 2022 (CSE DC)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 4,
+"hi": 12
+},
+"4 CSMA/CD": {
+"see": [
+"SEE Aug 2022 (CSE DC)",
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2025 (Cyber)",
+"SEE Aug 2025 (AI&DS)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (CSE-AI&ML CN)",
+"SEE Jan 2026 (Cyber)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE DC)",
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 4,
+"hi": 10
+},
+"4 CSMA/CA": {
+"see": [
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (Cyber)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (Cyber)",
+"SEE Aug 2025 (AI&DS)",
+"SEE Jan 2026 (CSE-AI&ML CN)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 6,
+"hi": 10
+},
+"4 CSMA persistence": {
+"see": [
+"SEE Aug 2022 (CSE DC)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (Cyber)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (Cyber)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE DC)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2025 (CSE)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 4,
+"hi": 8
+},
+"4 Block coding + Hamming distance": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2025 (Cyber)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (Cyber)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2024 (CSE)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "SEE Jan 2026 (Cyber)",
+"lo": 4,
+"hi": 8
+},
+"4 Controlled access": {
+"see": [
+"Supp Sep 2022 (CSE)",
+"SEE Sep 2023 (Cyber)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2024 (Cyber)",
+"SEE Jan 2026 (CSE-AI&ML CN)"
+],
+"cse": [
+"Supp Sep 2022 (CSE)",
+"SEE Aug 2024 (CSE)"
+],
+"last": "SEE Jan 2026 (CSE-AI&ML CN)",
+"lo": 5,
+"hi": 8
+},
+"5 Nyquist/Shannon": {
+"see": [
+"SEE Aug 2022 (CSE DC)",
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (Cyber)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (Cyber)",
+"SEE Aug 2025 (AI&DS)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (CSE-AI&ML CN)",
+"SEE Jan 2026 (Cyber)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE DC)",
+"SEE Aug 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 4,
+"hi": 8
+},
+"5 Impairments": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"SEE Aug 2022 (CSE DC)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Sep 2023 (Cyber)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (Cyber)",
+"Supp Sep 2025 (CSE)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"SEE Aug 2022 (CSE DC)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 4,
+"hi": 8
+},
+"5 Line coding": {
+"see": [
+"SEE Aug 2022 (CSE DC)",
+"Supp Sep 2022 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (Cyber)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (Cyber)",
+"SEE Aug 2025 (AI&DS)",
+"SEE Jan 2026 (CSE-AI&ML CN)",
+"SEE Jan 2026 (Cyber)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE DC)",
+"Supp Sep 2022 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2025 (CSE)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 6,
+"hi": 10
+},
+"5 PCM": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (Cyber)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"SEE Aug 2025 (AI&DS)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (Cyber)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"Supp Jul 2023 (CSE)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2025 (CSE)",
+"SEE Aug 2025 (CSE old)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 6,
+"hi": 8
+},
+"5 Bit rate + delay sums": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"SEE Sep 2023 (Cyber)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2024 (AI&DS)",
+"SEE Aug 2024 (CSE)",
+"SEE Aug 2024 (Cyber)",
+"SEE Aug 2025 (Cyber)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (Cyber)",
+"SEE Jun 2026 (AI&DS)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"Supp Sep 2022 (CSE)",
+"SEE Aug 2024 (CSE)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "SEE Jun 2026 (AI&DS)",
+"lo": 4,
+"hi": 8
+},
+"5 Hidden/exposed": {
+"see": [
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (Cyber)",
+"SEE Aug 2024 (AI&ML)",
+"SEE Aug 2025 (CSE)",
+"Supp Sep 2025 (CSE)",
+"SEE Jan 2026 (Cyber)"
+],
+"cse": [
+"Supp Jul 2023 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2025 (CSE)",
+"Supp Sep 2025 (CSE)"
+],
+"last": "SEE Jan 2026 (Cyber)",
+"lo": 4,
+"hi": 10
+},
+"5 Modulation": {
+"see": [
+"SEE Aug 2022 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Sep 2023 (AI&ML)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)"
+],
+"cse": [
+"SEE Aug 2022 (CSE)",
+"SEE Sep 2023 (CSE)",
+"SEE Aug 2024 (CSE old)",
+"SEE Aug 2024 (CSE)"
+],
+"last": "SEE Aug 2024 (CSE)",
+"lo": 6,
+"hi": 8
+}
+}
+}
