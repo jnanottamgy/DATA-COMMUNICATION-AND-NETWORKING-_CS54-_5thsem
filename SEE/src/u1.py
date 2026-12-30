@@ -54,7 +54,7 @@ def d_topo():
     y0=360; d.line(30,y0,270,y0,INK,5); d.line(30,y0-10,30,y0+10,INK,5); d.line(270,y0-10,270,y0+10,INK,5)
     for x,t in zip((66,122,178,234),"ABCD"): d.line(x,y0,x,y0-44,C.A,1.8); d.circle(x,y0,4.5,WARN); nd(x,y0-56,t)
     d.text(150,252,"Bus",15,700); d.text(150,y0+22,"one long cable (backbone)",12,500); d.text(150,436,"everyone taps into one cable",12,400,GREY)
-    d.text(77,y0-24,"drop line",11,500,GREY,"start"); d.text(276,y0-18,"cable end",11,500,GREY,"end"); d.text(66,y0+14,"tap",11,500,WARN,"middle") if False else None
+    d.text(59,y0-22,"drop line",11,500,GREY,"end"); d.text(272,y0+22,"cable end",11,500,GREY); d.text(66,y0+14,"tap",11,500,WARN,"middle") if False else None
     # ring
     cx,cy,r=490,346,64; A_=(-90,-30,30,90,150,210); P=[(cx+r*1.25*math.cos(math.radians(a)),cy+r*math.sin(math.radians(a))) for a in A_]
     for i in range(6):

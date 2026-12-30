@@ -150,3 +150,7 @@ tbody tr:first-child{break-after:avoid}tbody tr:last-child{break-before:avoid}
 .ct{margin:0 0 15px}.ct td{padding:3.6px 8px 3.6px 0!important;font-size:9.6pt;border-color:#EBEEF2}.ct th{font-size:11pt;padding:5px 0}.ct td.bx{width:22px;color:#A8B2C1;font-size:11pt;line-height:1}.ct td.no2{width:38px;font-weight:700;color:var(--a)}.ct .pp{width:78px;color:#5B6676;text-align:right}.ct .r{width:44px;text-align:right;font-weight:600;padding-right:0!important}
 
 .lv{white-space:nowrap}
+
+.h1s{font-size:50pt!important}
+.qi tr.tp td{padding-top:7px!important;border-color:#D5DBE4}.qi .no2{white-space:nowrap}.qi i{font-style:normal;color:#98A2B3;font-size:8.6pt;margin-left:4px}.qi .mk{text-align:right;color:#5B6676;white-space:nowrap}.qi th.mk,.qi th.pp,.qi th.r{font-size:8.8pt;font-weight:600}
+.qi tr{break-inside:avoid}.qi tr.tp{break-after:avoid}
