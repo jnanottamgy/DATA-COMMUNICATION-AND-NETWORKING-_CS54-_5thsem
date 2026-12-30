@@ -172,7 +172,7 @@ def d_nav():
     def br(x,y1,y2,t,s_=-1): d.line(x+s_*9,y1,x+s_*9,y2,WARN,2.2); d.text(x+s_*15,(y1+y2)/2,t,11.5,700,WARN,"end" if s_<0 else "start")
     br(70,36,64,"DIFS"); d.arrow(72,66,248,80,C.A,2.2); d.text(160,62,"RTS",12.5,700,C.A); br(250,82,100,"SIFS",1); d.arrow(248,102,72,116,GOOD,2.2); d.text(160,98,"CTS",12.5,700,GOOD); br(70,118,136,"SIFS")
     d.poly([(72,138),(248,152),(248,190),(72,176)],C.A,0,head=False) if False else None; d.path("M72 138L248 150L248 192L72 180Z",C.A,1.6,C.T); d.text(160,165,"Data",14,700); br(250,194,212,"SIFS",1); d.arrow(248,214,72,228,GOOD,2.2); d.text(160,210,"ACK",12.5,700,GOOD)
-    d.rect(448,82,104,148,SOFT,GREY,6,1.4,"5 4"); d.lines(500,150,"NAV\nstay silent",13,700,INK); d.arrow(252,84,446,84,C.A,1.4,"3 4",size=6); d.text(376,74,"they hear RTS too",11.5,500,GREY); d.text(500,248,"channel free again",11.5,600,GOOD,halo=True); return d.out("RTS = request to send, CTS = clear to send, SIFS = a very short wait, DIFS = a longer wait")
+    d.rect(448,104,104,126,SOFT,GREY,6,1.4,"5 4"); d.lines(500,166,"NAV\nstay silent",13,700,INK); d.arrow(252,103,446,107,GOOD,1.6,"3 4",size=6); d.text(362,93,"everyone hears CTS too",11.5,500,GREY); d.text(500,248,"channel free again",11.5,600,GOOD,halo=True); return d.out("RTS = request to send, CTS = clear to send, SIFS = a very short wait, DIFS = a longer wait")
 def d_res():
     d=D(W,146,"reservation"); 
     def rf(x,b,lab):

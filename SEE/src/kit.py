@@ -273,7 +273,7 @@ def _segs(scheme,bits,start):
     for i,b in enumerate(bits):
         b=int(b)
         if scheme=="Unipolar NRZ": o.append((i,i+1,b))
-        elif scheme=="Polar NRZ-L": o.append((i,i+1,1 if b else -1))
+        elif scheme=="Polar NRZ-L": o.append((i,i+1,-1 if b else 1))      # textbook drawing: 0 = +, 1 = -
         elif scheme=="NRZ-I":
             if b: lv=-lv
             o.append((i,i+1,lv))

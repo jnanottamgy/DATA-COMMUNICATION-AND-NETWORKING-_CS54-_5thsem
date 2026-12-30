@@ -144,3 +144,9 @@ tbody tr:first-child{break-after:avoid}tbody tr:last-child{break-before:avoid}
 .cols.crc{align-items:start;gap:14px;break-inside:avoid;margin:2px 0 4px}.cols.crc .fig{margin:6px 0 8px;text-align:left}.cols.crc .fig svg{margin:0}
 
 .cols.walk{grid-template-columns:auto 1fr;gap:30px;align-items:start;margin:4px 0 8px}.cols.walk .fig{margin:0;text-align:left}.cols.walk .fig svg{margin:0}
+.front{break-before:page}.ft{margin-bottom:14px;font-size:24pt}
+.cv{height:245mm;padding-left:22mm;display:flex;flex-direction:column;justify-content:center}.cv h1{font-size:58pt;margin:10px 0 18px}.c1{font:700 13pt "BookSans";color:#5B6676}.c2{font-size:15pt;line-height:1.55;color:#3B4656;max-width:135mm;margin-bottom:44px}
+.c3 div{border-left:5px solid;padding:7px 0 7px 16px;margin-bottom:11px;font-size:12.5pt}.c3 b{display:inline-block;width:74px}
+.ct{margin:0 0 15px}.ct td{padding:3.6px 8px 3.6px 0!important;font-size:9.6pt;border-color:#EBEEF2}.ct th{font-size:11pt;padding:5px 0}.ct td.bx{width:22px;color:#A8B2C1;font-size:11pt;line-height:1}.ct td.no2{width:38px;font-weight:700;color:var(--a)}.ct .pp{width:78px;color:#5B6676;text-align:right}.ct .r{width:44px;text-align:right;font-weight:600;padding-right:0!important}
+
+.lv{white-space:nowrap}
