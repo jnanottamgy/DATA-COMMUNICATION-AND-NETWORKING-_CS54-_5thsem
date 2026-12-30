@@ -54,7 +54,7 @@ h3{font-weight:700;font-size:13.6pt;line-height:1.25;letter-spacing:-.008em}
 .qn{flex:none;font-size:8.8pt;font-weight:600;color:var(--a);white-space:nowrap}
 .ask{margin:6px 0 0;font-size:9.8pt;line-height:1.52;color:#5B6676}
 .nt{display:inline-block;font:700 7.6pt "BookSans";letter-spacing:.07em;text-transform:uppercase;color:#fff;background:var(--a);border-radius:4px;padding:3.5px 8px;margin-right:9px;vertical-align:2.5px}
-.nq{border-top:1px solid #DDE3EB;padding-top:20px;margin-top:28px}
+.nq{border-top:1px solid #DDE3EB;padding-top:15px;margin-top:22px}
 /* exam answer */
 .ans{margin:0 0 18px}
 .ans>*{border-left:3px solid var(--a);padding-left:18px;margin-top:0!important;margin-bottom:0!important;padding-bottom:9px}
@@ -141,3 +141,6 @@ table.dj td.done{color:#98A2B3}table.dj td.pick{background:var(--t);color:var(--
 
 .tw.kp{break-inside:avoid}
 tbody tr:first-child{break-after:avoid}tbody tr:last-child{break-before:avoid}
+.cols.crc{align-items:start;gap:14px;break-inside:avoid;margin:2px 0 4px}.cols.crc .fig{margin:6px 0 8px;text-align:left}.cols.crc .fig svg{margin:0}
+
+.cols.walk{grid-template-columns:auto 1fr;gap:30px;align-items:start;margin:4px 0 8px}.cols.walk .fig{margin:0;text-align:left}.cols.walk .fig svg{margin:0}

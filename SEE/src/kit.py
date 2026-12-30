@@ -28,12 +28,22 @@ _MONO="/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-%s.ttf"
 def _font(w,mono):
     return ImageFont.truetype(_MONO%("Bold" if w>=600 else "Regular") if mono else _FILES[w],100)
 def tw(s,size=13,weight=400,mono=False):
-    return _font(weight,mono).getlength(s)*size/100
+    return _font(weight,mono).getlength(re.sub(r"[\^_]\{([^}]*)\}",r"\1",s))*size/100
 
 def esc(s): return html.escape(s,quote=False)
 def f(v): return ("%.2f"%v).rstrip("0").rstrip(".")
 
 PROBLEMS=[]
+def ss(t,size):
+    """2^{K} -> raised K, T_{p} -> lowered p"""
+    if "{" not in t: return t
+    o="";back=0
+    for p_ in re.split(r"([\^_]\{[^}]*\})",t):
+        if not p_: continue
+        if p_[0] in "^_" and p_[1:2]=="{":
+            dy=(-size*.36 if p_[0]=="^" else size*.22); o+=f'<tspan dy="{f(back+dy)}" font-size="{f(size*.72)}">{p_[2:-1]}</tspan>'; back=-dy
+        else: o+=f'<tspan dy="{f(back)}">{p_}</tspan>' if back else p_; back=0
+    return o
 class D:
     """A small SVG canvas. 1 unit = 1 CSS px on the page, so text sizes are real."""
     def __init__(s,w,h,name=""): s.w,s.h,s.o,s.name=w,h,[],name
@@ -51,7 +61,7 @@ class D:
         if halo:
             ww,hh=tw(t,size,weight,mono)+8,size*1.16
             s.o.append(f'<rect x="{f(x-ww/2)}" y="{f(y-hh/2)}" width="{f(ww)}" height="{f(hh)}" fill="{WHITE}"{st}/>')
-        s.o.append(f'<text x="{f(x)}" y="{f(ty)}" font-family="{fam}" font-size="{size}" font-weight="{weight}" fill="{fill}" text-anchor="{a}"'+(' font-style="italic"' if italic else "")+hal+st+f'>{esc(t)}</text>')
+        s.o.append(f'<text x="{f(x)}" y="{f(ty)}" font-family="{fam}" font-size="{size}" font-weight="{weight}" fill="{fill}" text-anchor="{a}"'+(' font-style="italic"' if italic else "")+hal+st+f'>{ss(esc(t),size)}</text>')
         return s
     def lines(s,x,y,t,size=13,weight=400,fill=INK,a="middle",lh=1.35,mono=False):
         """multi-line text centred vertically on y"""
@@ -314,11 +324,11 @@ def crc_steps(data,gen,append=True):
         cur=res[1:]+nxt
     return bits,q,rows,cur
 def crc_rem(data,gen,append=True): return crc_steps(data,gen,append)[3]
-def crc_svg(data,gen,append=True,title=None,cw=13,lh=17,notes=False,name="crc",w=None,skip0=True):
+def crc_svg(data,gen,append=True,title=None,cw=13,lh=16,notes=False,name="crc",w=None,skip0=True):
     bits,q,rows,rem=crc_steps(data,gen,append); k=len(gen); n=len(bits)
-    left=k*cw+20; W=w or max(left+n*cw+(230 if notes else 14),150)
+    left=k*cw+20; W=w or max(left+n*cw+(230 if notes else 14),(tw(title,12.5,700)+8) if title else 150)
     y0=(24 if title else 4)
-    H=y0+lh*2+6+sum(2*lh+7 for _ in rows)+lh+8
+    H=y0+lh*2+sum(2*lh+7 for _ in rows)+5
     d=D(W,H,f"{name}{data}/{gen}{append}")
     if title: d.text(2,9,title,12.5,700,C.A,"start")
     def put(col,y,s,fill=INK,wt=400):
@@ -413,7 +423,7 @@ def keep(*x): return '<div class="keep">'+"".join(x)+"</div>"
 def opener(u,title,lead,safe,hit,tot,extra=""):
     ts=[t for t in TOPICS if t["id"].startswith(f"{u}.")]
     A=sorted([t for t in ts if t["id"] in safe],key=lambda t:-t["n"]); B=sorted([t for t in ts if t["id"] not in safe],key=lambda t:-t["n"])
-    def rows(L): return "".join(f'<tr><td class="bx">☐</td><td><a href="#t{t["id"].replace(".","-")}"><b>{t["id"]}</b>&ensp;{t["title"]}</a></td><td><span class="lv {t["lc"]}">{t["lv"]}</span></td><td class="ct">{t["n"]} papers</td><td class="pg">[[p:t{t["id"].replace(".","-")}]]</td></tr>' for t in L)
+    def rows(L): return "".join(f'<tr><td class="bx">☐</td><td><a href="#t{t["id"].replace(".","-")}"><b>{t["id"]}</b>&ensp;{t["title"]}</a></td><td><span class="lv {t["lc"]}">{t["lv"]}</span></td><td class="ct">{t["n"]} paper{"s" if t["n"]>1 else ""}</td><td class="pg">[[p:t{t["id"].replace(".","-")}]]</td></tr>' for t in L)
     return (f'<section class="uo" id="unit{u}"><div class="un">UNIT {u}</div><h1>{title}</h1><div class="lead">{lead}</div>{extra}'
             f'<div class="sub big">Study these {len(A)} first</div><p>In past end-sem papers, knowing only these {len(A)} topics would have let you write one complete 20-mark question in <b>{hit} of the {tot}</b> choices.</p>'
             f'<table class="plan plain"><tbody>{rows(A)}</tbody></table><div class="sub big">Then these</div><table class="plan plain"><tbody>{rows(B)}</tbody></table></section>')
