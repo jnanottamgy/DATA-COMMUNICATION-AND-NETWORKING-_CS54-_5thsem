@@ -3,7 +3,7 @@ import re
 import kit
 from kit import *
 import u1,u2,u3,u4,u5
-MODS={1:u1,2:u2,3:u3,4:u4,5:u5}; ADD={3:["3.9"]}; COVER={1:19,2:13,3:14,4:16,5:15}     # choices fully answerable in past end-sem papers
+MODS={1:u1,2:u2,3:u3,4:u4,5:u5}; ADD={3:["3.9"]}; COVER={1:19,2:13,3:12,4:12,5:15}     # choices fully answerable in past end-sem papers
 from front import UN,COL
 DROP={1:["Traffic intensity","Client-server distribution","P2P distribution","Four characteristics","Which DNS record"],2:["Receive window"],3:["ARP request"],4:["Hamming code","Burst errors"],5:["Ethernet frame","MAC address type","Data is 30 bytes","Type of address 03","Which is shorter"]}
 sec=lambda h:re.split(r'(?=<section )',h)

@@ -11,7 +11,7 @@ def html():
       +p("The row of small squares under each title is one square per paper. <b>Filled = asked.</b> The darkest ones are CSE papers. Beside every question you also see how many times it came and for how many marks.")
       +sub("How to study it")+ol("Go unit by unit, 1 to 5. The first page of each unit lists which topics to do <b>first</b>.","Read <b>The idea</b>. Do not write yet, only understand it.","Study <b>Write this in the exam</b>. Draw the diagram once on rough paper without looking.","For numericals, cover the working, solve it yourself, then compare.","Finish a unit with its last page: the formulas and a 2-minute self-test.")
       +sub("If time is short")+p("Do only the “Study these first” list of every unit. In past end-sem papers those topics alone would have let you write a complete 20-mark question this often:")
-      +tbl(["Unit 1","Unit 2","Unit 3","Unit 4","Unit 5"],[["<b>19 of 23</b>","13 of 13","14 of 16","16 of 17","15 of 16"]],"tight c",[20]*5)
+      +tbl(["Unit 1","Unit 2","Unit 3","Unit 4","Unit 5"],[["<b>19 of 23</b>","13 of 13","12 of 16","12 of 17","15 of 16"]],"tight c",[20]*5)
       +p("The counts come from a compiled list of 24 papers, from August 2022 to October 2026. The original papers were not checked again. Where a paper seems to have a printing mistake, the answer says so.","small")+"</section>")
     c='<section class="front toc"><h2 class="ft">Contents</h2>'
     for u in UN:

@@ -460,5 +460,5 @@ def html():
       +p("One step up in the slash means <b>half</b> the addresses. One step down means <b>double</b>.")
       +sub("3. Blocks start at multiples of their size")+p("A /27 has 32 addresses, so its blocks start at 0, 32, 64, 96 and so on. To find the block of .82, count in 32s until you pass 82. It lies between 64 and 95. No binary needed.")
       +mem(p("Learn this line by heart: <b>2, 4, 8, 16, 32, 64, 128, 256, 512, 1024, 2048, 4096</b>. These are 2<sup>1</sup> to 2<sup>12</sup>."),"Do this now"),"prep3")
-    op=opener(3,"Network layer",p("The network layer has two jobs. <b>Addressing:</b> give every device a unique IP address (3.1 to 3.6). <b>Routing:</b> find the best path through many routers (3.7 to 3.11).")+p("This unit has the most reliable marks in the paper. The numericals repeat almost word for word."),["3.3","3.6","3.10","3.5","3.1","3.2","3.8","3.11"],14,16)
+    op=opener(3,"Network layer",p("The network layer has two jobs. <b>Addressing:</b> give every device a unique IP address (3.1 to 3.6). <b>Routing:</b> find the best path through many routers (3.7 to 3.11).")+p("This unit has the most reliable marks in the paper. The numericals repeat almost word for word."),["3.3","3.6","3.10","3.5","3.1","3.2","3.8","3.11"],12,16)
     return f'<div class="unit3">{op}{pre}{h}</div>'
